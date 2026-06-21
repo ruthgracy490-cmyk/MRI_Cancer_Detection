@@ -1,0 +1,1 @@
+MRI Breast Cancer Detection is a deep learning-based application that analyzes breast MRI scans using CNN models to detect and classify cancerous regions. It supports early diagnosis through accurate medical image analysis with a fast, reliable, and user-friendly interface.
